@@ -1,0 +1,12 @@
+server:
+  port: ${PORT:8080}
+spring:
+  application:
+    name: taskflow-api
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/taskflow}
+app:
+  jwt:
+    secret: ${JWT_SECRET:TaskFlowDevelopmentSecretKeyChangeThisBeforeProduction123456789}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
